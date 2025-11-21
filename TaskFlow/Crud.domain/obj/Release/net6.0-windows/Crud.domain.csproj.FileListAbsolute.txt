@@ -1,0 +1,11 @@
+C:\Users\Wuemik\Desktop\TaskFlow-main\TaskFlow\Crud.domain\bin\Release\net6.0-windows\Crud.domain.deps.json
+C:\Users\Wuemik\Desktop\TaskFlow-main\TaskFlow\Crud.domain\bin\Release\net6.0-windows\Crud.domain.dll
+C:\Users\Wuemik\Desktop\TaskFlow-main\TaskFlow\Crud.domain\bin\Release\net6.0-windows\Crud.domain.pdb
+C:\Users\Wuemik\Desktop\TaskFlow-main\TaskFlow\Crud.domain\obj\Release\net6.0-windows\Crud.domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Wuemik\Desktop\TaskFlow-main\TaskFlow\Crud.domain\obj\Release\net6.0-windows\Crud.domain.AssemblyInfoInputs.cache
+C:\Users\Wuemik\Desktop\TaskFlow-main\TaskFlow\Crud.domain\obj\Release\net6.0-windows\Crud.domain.AssemblyInfo.cs
+C:\Users\Wuemik\Desktop\TaskFlow-main\TaskFlow\Crud.domain\obj\Release\net6.0-windows\Crud.domain.csproj.CoreCompileInputs.cache
+C:\Users\Wuemik\Desktop\TaskFlow-main\TaskFlow\Crud.domain\obj\Release\net6.0-windows\Crud.domain.dll
+C:\Users\Wuemik\Desktop\TaskFlow-main\TaskFlow\Crud.domain\obj\Release\net6.0-windows\refint\Crud.domain.dll
+C:\Users\Wuemik\Desktop\TaskFlow-main\TaskFlow\Crud.domain\obj\Release\net6.0-windows\Crud.domain.pdb
+C:\Users\Wuemik\Desktop\TaskFlow-main\TaskFlow\Crud.domain\obj\Release\net6.0-windows\ref\Crud.domain.dll
