@@ -1,5 +1,10 @@
 TaskFlow Application Setup Guide
 Ten dokument zawiera instrukcje, jak uruchomić aplikację desktopową TaskFlow.
+
+"Pobierz projekt (Clone or Download ZIP)".
+"Przejdź do folderu TaskFlow-main\TaskFlow\Crud.UI\bin\Release\net6.0-windows\win-x64\publish\".
+"Kliknij dwukrotnie plik Crud.UI.exe".
+
 Wymagania wstępne
 Aby aplikacja działała poprawnie, musisz mieć zainstalowane dwie rzeczy:
 Microsoft .NET Desktop Runtime 6.0 (x64):
